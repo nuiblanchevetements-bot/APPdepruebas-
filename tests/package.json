@@ -1,0 +1,12 @@
+{
+  "name": "nuiblanche-tests",
+  "private": true,
+  "description": "Pruebas de la app con un Supabase de mentira (no tocan la base de datos real)",
+  "scripts": {
+    "test": "node app.test.js"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.0.0"
+  }
+}
